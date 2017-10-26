@@ -1,3 +1,0 @@
-***
-### The Problem
-### Use Cases
