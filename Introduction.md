@@ -2,9 +2,11 @@
 
 ***
 ## Team Members:
-Aleem Ali
-Mitchell Yick
-Nicole Muzquiz
-Salman Charolia
+* Aleem Ali
+* Mitchell Yick
+* Nicole Muzquiz
+* Salman Charolia
 
 ***
+### The Problem
+### Use Cases
